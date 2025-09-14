@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { LogIn, UserPlus, Eye, EyeOff } from 'lucide-react';
+import { a } from 'framer-motion/client';
 
 interface AuthPageProps {
   onComplete: (authData: { email?: string; password?: string }) => void;
@@ -62,6 +63,7 @@ const AuthPage: React.FC<AuthPageProps> = ({ onComplete, userData }) => {
       onComplete({
         email: formData.email,
         password: formData.password
+        
       });
     }
   };
@@ -125,7 +127,7 @@ const AuthPage: React.FC<AuthPageProps> = ({ onComplete, userData }) => {
                   : 'text-silver-lake hover:text-platinum'
               }`}
             >
-              Login
+              Login in
             </button>
             <button
               onClick={() => setIsLogin(false)}
@@ -228,14 +230,14 @@ const AuthPage: React.FC<AuthPageProps> = ({ onComplete, userData }) => {
             )}
 
             {/* Submit Button */}
-            <button
-              onClick={handleSubmit}
+            <a
+              href='http://localhost:5175/'
               className="w-full bg-yinmn-blue text-platinum py-4 rounded-xl text-lg font-semibold font-body
                          hover:bg-silver-lake hover:text-oxford-blue transition-all duration-300 
                          shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95"
             >
               {isLogin ? 'Login' : 'Create Account'}
-            </button>
+            </a>
           </motion.div>
 
           {/* User Info Preview */}

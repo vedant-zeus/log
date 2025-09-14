@@ -48,19 +48,7 @@ const WelcomePage: React.FC<WelcomePageProps> = ({ onNext }) => {
             className="relative mb-8"
           >
             <div className="relative w-32 h-32 mx-auto mb-6">
-              {/* Student character */}
-              <div className="w-full h-full bg-gradient-to-b from-platinum to-silver-lake rounded-full flex items-center justify-center relative overflow-hidden">
-                {/* Face */}
-                <div className="absolute inset-3 bg-gradient-to-b from-orange-200 to-orange-300 rounded-full">
-                  {/* Eyes */}
-                  <div className="absolute top-8 left-8 w-2 h-2 bg-oxford-blue rounded-full"></div>
-                  <div className="absolute top-8 right-8 w-2 h-2 bg-oxford-blue rounded-full"></div>
-                  {/* Smile */}
-                  <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 w-6 h-3 border-b-2 border-oxford-blue rounded-b-full"></div>
-                  {/* Hair */}
-                  <div className="absolute -top-1 left-3 right-3 h-6 bg-gradient-to-r from-amber-700 to-amber-600 rounded-t-full"></div>
-                </div>
-              </div>
+              
               
               {/* Floating elements */}
               <motion.div 
